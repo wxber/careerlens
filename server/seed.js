@@ -58,7 +58,7 @@ export async function runSeed({ log = console.log } = {}) {
 
   // Accounts (passwords are only set on first creation, so re-seeding never resets a changed password)
   await upsert(User, { email: 'admin@careerlens.app' }, { fullName: 'CareerLens Admin', role: 'ADMIN', isActive: true },
-    { passwordHash: await hashPassword('Admin1234!') });
+    { passwordHash: await hashPassword(process.env.ADMIN_PASSWORD || 'Admin1234!') });
 
   let demoInfo = 'skipped (production)';
   if (!env.isProd || process.env.SEED_DEMO === 'true') {
