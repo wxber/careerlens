@@ -1,0 +1,833 @@
+{
+ "_note": "CACHED / FALLBACK catalog. Titles, partners, URLs and skill tags were curated by CareerLens editors and have NOT been live-verified. Ratings, review counts, durations and prices are deliberately omitted because they cannot be verified offline. Edit/verify entries from the admin panel or run a live sync.",
+ "courses": [
+  {
+   "platform": "COURSERA",
+   "title": "Machine Learning Specialization",
+   "instructorOrPartner": "DeepLearning.AI & Stanford Online",
+   "courseUrl": "https://www.coursera.org/specializations/machine-learning-introduction",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "machine-learning",
+    "statistics"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "Deep Learning Specialization",
+   "instructorOrPartner": "DeepLearning.AI",
+   "courseUrl": "https://www.coursera.org/specializations/deep-learning",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "deep-learning",
+    "machine-learning",
+    "python"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "Python for Everybody Specialization",
+   "instructorOrPartner": "University of Michigan",
+   "courseUrl": "https://www.coursera.org/specializations/python",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "python"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "Google Data Analytics Professional Certificate",
+   "instructorOrPartner": "Google",
+   "courseUrl": "https://www.coursera.org/professional-certificates/google-data-analytics",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "sql",
+    "data-viz",
+    "statistics"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "SQL for Data Science",
+   "instructorOrPartner": "University of California, Davis",
+   "courseUrl": "https://www.coursera.org/learn/sql-for-data-science",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "sql"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "HTML, CSS, and JavaScript for Web Developers",
+   "instructorOrPartner": "Johns Hopkins University",
+   "courseUrl": "https://www.coursera.org/learn/html-css-javascript-for-web-developers",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "html-css",
+    "javascript"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "Meta Front-End Developer Professional Certificate",
+   "instructorOrPartner": "Meta",
+   "courseUrl": "https://www.coursera.org/professional-certificates/meta-front-end-developer",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "html-css",
+    "javascript",
+    "react",
+    "git"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "Meta Back-End Developer Professional Certificate",
+   "instructorOrPartner": "Meta",
+   "courseUrl": "https://www.coursera.org/professional-certificates/meta-back-end-developer",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "python",
+    "sql",
+    "rest-api",
+    "git"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "Server-side Development with NodeJS, Express and MongoDB",
+   "instructorOrPartner": "The Hong Kong University of Science and Technology",
+   "courseUrl": "https://www.coursera.org/learn/server-side-nodejs",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "rest-api",
+    "auth-security"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "Version Control",
+   "instructorOrPartner": "Meta",
+   "courseUrl": "https://www.coursera.org/learn/version-control",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "git"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "Statistical Inference",
+   "instructorOrPartner": "Johns Hopkins University",
+   "courseUrl": "https://www.coursera.org/learn/statistical-inference",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "statistics"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "Data Analysis with Python",
+   "instructorOrPartner": "IBM",
+   "courseUrl": "https://www.coursera.org/learn/data-analysis-with-python",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "pandas",
+    "python",
+    "data-viz"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "Mathematics for Machine Learning Specialization",
+   "instructorOrPartner": "Imperial College London",
+   "courseUrl": "https://www.coursera.org/specializations/mathematics-machine-learning",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "machine-learning",
+    "statistics"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "Programming with JavaScript",
+   "instructorOrPartner": "Meta",
+   "courseUrl": "https://www.coursera.org/learn/programming-with-javascript",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "javascript"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "Crash Course on Python",
+   "instructorOrPartner": "Google",
+   "courseUrl": "https://www.coursera.org/learn/python-crash-course",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "python"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "Neural Networks and Deep Learning",
+   "instructorOrPartner": "DeepLearning.AI",
+   "courseUrl": "https://www.coursera.org/learn/neural-networks-deep-learning",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "deep-learning"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "React Basics",
+   "instructorOrPartner": "Meta",
+   "courseUrl": "https://www.coursera.org/learn/react-basics",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "react",
+    "javascript"
+   ]
+  },
+  {
+   "platform": "COURSERA",
+   "title": "Machine Learning with Python",
+   "instructorOrPartner": "IBM",
+   "courseUrl": "https://www.coursera.org/learn/machine-learning-with-python",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "machine-learning",
+    "python"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "The Complete JavaScript Course",
+   "instructorOrPartner": "Jonas Schmedtmann",
+   "courseUrl": "https://www.udemy.com/course/the-complete-javascript-course/",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "javascript"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "Node.js, Express, MongoDB & More: The Complete Bootcamp",
+   "instructorOrPartner": "Jonas Schmedtmann",
+   "courseUrl": "https://www.udemy.com/course/nodejs-express-mongodb-bootcamp/",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "rest-api",
+    "auth-security"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "NodeJS - The Complete Guide (MVC, REST APIs, GraphQL, Deno)",
+   "instructorOrPartner": "Maximilian Schwarzmüller",
+   "courseUrl": "https://www.udemy.com/course/nodejs-the-complete-guide/",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "rest-api"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "React - The Complete Guide",
+   "instructorOrPartner": "Maximilian Schwarzmüller",
+   "courseUrl": "https://www.udemy.com/course/react-the-complete-guide-incl-redux/",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "react",
+    "javascript"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "The Web Developer Bootcamp",
+   "instructorOrPartner": "Colt Steele",
+   "courseUrl": "https://www.udemy.com/course/the-web-developer-bootcamp/",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "html-css",
+    "javascript",
+    "nodejs",
+    "express",
+    "mongodb"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "100 Days of Code: The Complete Python Pro Bootcamp",
+   "instructorOrPartner": "Dr. Angela Yu",
+   "courseUrl": "https://www.udemy.com/course/100-days-of-code/",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "python"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "Python for Data Science and Machine Learning Bootcamp",
+   "instructorOrPartner": "Jose Portilla",
+   "courseUrl": "https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "python",
+    "pandas",
+    "machine-learning",
+    "data-viz"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "The Complete SQL Bootcamp",
+   "instructorOrPartner": "Jose Portilla",
+   "courseUrl": "https://www.udemy.com/course/the-complete-sql-bootcamp/",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "sql"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "Docker & Kubernetes: The Practical Guide",
+   "instructorOrPartner": "Maximilian Schwarzmüller",
+   "courseUrl": "https://www.udemy.com/course/docker-kubernetes-the-practical-guide/",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "docker"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "Understanding TypeScript",
+   "instructorOrPartner": "Maximilian Schwarzmüller",
+   "courseUrl": "https://www.udemy.com/course/understanding-typescript/",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "typescript",
+    "javascript"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "The Complete Web Developer: Zero to Mastery",
+   "instructorOrPartner": "Andrei Neagoie",
+   "courseUrl": "https://www.udemy.com/course/the-complete-web-developer-zero-to-mastery/",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "html-css",
+    "javascript",
+    "react",
+    "nodejs"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "Machine Learning A-Z: AI, Python & R",
+   "instructorOrPartner": "Kirill Eremenko & Hadelin de Ponteves",
+   "courseUrl": "https://www.udemy.com/course/machinelearning/",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "machine-learning",
+    "python"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "Complete Python Bootcamp: From Zero to Hero in Python",
+   "instructorOrPartner": "Jose Portilla",
+   "courseUrl": "https://www.udemy.com/course/complete-python-bootcamp/",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "python"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "Git Complete: The definitive, step-by-step guide to Git",
+   "instructorOrPartner": "Jason Taylor",
+   "courseUrl": "https://www.udemy.com/course/git-complete/",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "git"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "The Git & GitHub Bootcamp",
+   "instructorOrPartner": "Colt Steele",
+   "courseUrl": "https://www.udemy.com/course/git-and-github-bootcamp/",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "git"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "MongoDB - The Complete Developer's Guide",
+   "instructorOrPartner": "Maximilian Schwarzmüller",
+   "courseUrl": "https://www.udemy.com/course/mongodb-the-complete-developers-guide/",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "mongodb"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "JavaScript Unit Testing - The Practical Guide",
+   "instructorOrPartner": "Maximilian Schwarzmüller",
+   "courseUrl": "https://www.udemy.com/course/javascript-unit-testing-the-practical-guide/",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "testing",
+    "javascript"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "Data Analysis with Pandas and Python",
+   "instructorOrPartner": "Boris Paskhaver",
+   "courseUrl": "https://www.udemy.com/course/data-analysis-with-pandas/",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "pandas",
+    "python"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "Tableau A-Z: Hands-On Tableau Training for Data Science",
+   "instructorOrPartner": "Kirill Eremenko",
+   "courseUrl": "https://www.udemy.com/course/tableau10/",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "data-viz"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "Deep Learning A-Z: Hands-On Artificial Neural Networks",
+   "instructorOrPartner": "Kirill Eremenko & Hadelin de Ponteves",
+   "courseUrl": "https://www.udemy.com/course/deeplearning/",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "deep-learning"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "PyTorch for Deep Learning Bootcamp",
+   "instructorOrPartner": "Daniel Bourke",
+   "courseUrl": "https://www.udemy.com/course/pytorch-for-deep-learning/",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "deep-learning",
+    "python"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "Build Responsive Real-World Websites with HTML and CSS",
+   "instructorOrPartner": "Jonas Schmedtmann",
+   "courseUrl": "https://www.udemy.com/course/design-and-develop-a-killer-website-with-html5-and-css3/",
+   "difficulty": "BEGINNER",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "html-css"
+   ]
+  },
+  {
+   "platform": "UDEMY",
+   "title": "The Complete Node.js Developer Course",
+   "instructorOrPartner": "Andrew Mead",
+   "courseUrl": "https://www.udemy.com/course/the-complete-nodejs-developer-course-2/",
+   "difficulty": "INTERMEDIATE",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "testing"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "MDN: Learn web development",
+   "instructorOrPartner": "Mozilla",
+   "courseUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "html-css",
+    "javascript"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "MDN: JavaScript Guide",
+   "instructorOrPartner": "Mozilla",
+   "courseUrl": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "javascript"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "MDN: HTTP",
+   "instructorOrPartner": "Mozilla",
+   "courseUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+   "difficulty": "INTERMEDIATE",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "rest-api"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "Node.js Learn",
+   "instructorOrPartner": "OpenJS Foundation",
+   "courseUrl": "https://nodejs.org/en/learn",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "nodejs"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "Express: Routing guide",
+   "instructorOrPartner": "Express.js",
+   "courseUrl": "https://expressjs.com/en/guide/routing.html",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "express",
+    "rest-api"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "React: Learn",
+   "instructorOrPartner": "React team",
+   "courseUrl": "https://react.dev/learn",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "react"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "TypeScript Handbook",
+   "instructorOrPartner": "Microsoft",
+   "courseUrl": "https://www.typescriptlang.org/docs/handbook/intro.html",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "typescript"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "Docker: Get Started",
+   "instructorOrPartner": "Docker",
+   "courseUrl": "https://docs.docker.com/get-started/",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "docker"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "pandas: Getting Started",
+   "instructorOrPartner": "pandas project",
+   "courseUrl": "https://pandas.pydata.org/docs/getting_started/index.html",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "pandas"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "scikit-learn User Guide",
+   "instructorOrPartner": "scikit-learn project",
+   "courseUrl": "https://scikit-learn.org/stable/user_guide.html",
+   "difficulty": "INTERMEDIATE",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "machine-learning"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "PyTorch Tutorials",
+   "instructorOrPartner": "PyTorch",
+   "courseUrl": "https://pytorch.org/tutorials/",
+   "difficulty": "INTERMEDIATE",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "deep-learning"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "MongoDB University",
+   "instructorOrPartner": "MongoDB",
+   "courseUrl": "https://learn.mongodb.com/",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "mongodb"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "Git documentation",
+   "instructorOrPartner": "Git project",
+   "courseUrl": "https://git-scm.com/doc",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "git"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "The Python Tutorial",
+   "instructorOrPartner": "Python Software Foundation",
+   "courseUrl": "https://docs.python.org/3/tutorial/",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "python"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "Node.js test runner",
+   "instructorOrPartner": "OpenJS Foundation",
+   "courseUrl": "https://nodejs.org/api/test.html",
+   "difficulty": "INTERMEDIATE",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "testing",
+    "nodejs"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "Matplotlib User Guide",
+   "instructorOrPartner": "Matplotlib project",
+   "courseUrl": "https://matplotlib.org/stable/users/index.html",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "data-viz"
+   ]
+  },
+  {
+   "platform": "OFFICIAL_DOCS",
+   "title": "Introduction to JSON Web Tokens",
+   "instructorOrPartner": "Auth0",
+   "courseUrl": "https://jwt.io/introduction",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "auth-security"
+   ]
+  },
+  {
+   "platform": "PRACTICE_SITE",
+   "title": "freeCodeCamp",
+   "instructorOrPartner": "freeCodeCamp",
+   "courseUrl": "https://www.freecodecamp.org/learn",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "javascript",
+    "html-css"
+   ]
+  },
+  {
+   "platform": "PRACTICE_SITE",
+   "title": "SQLBolt",
+   "instructorOrPartner": "SQLBolt",
+   "courseUrl": "https://sqlbolt.com/",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "sql"
+   ]
+  },
+  {
+   "platform": "PRACTICE_SITE",
+   "title": "Kaggle Learn",
+   "instructorOrPartner": "Kaggle",
+   "courseUrl": "https://www.kaggle.com/learn",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "python",
+    "pandas",
+    "machine-learning",
+    "sql"
+   ]
+  },
+  {
+   "platform": "PRACTICE_SITE",
+   "title": "The Odin Project",
+   "instructorOrPartner": "The Odin Project",
+   "courseUrl": "https://www.theodinproject.com/",
+   "difficulty": "BEGINNER",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "javascript",
+    "html-css",
+    "nodejs",
+    "git"
+   ]
+  },
+  {
+   "platform": "PRACTICE_SITE",
+   "title": "Exercism",
+   "instructorOrPartner": "Exercism",
+   "courseUrl": "https://exercism.org/",
+   "difficulty": "ALL_LEVELS",
+   "isFree": true,
+   "priceLabel": "Free",
+   "matchedSkillTags": [
+    "python",
+    "javascript"
+   ]
+  },
+  {
+   "platform": "PRACTICE_SITE",
+   "title": "Frontend Mentor",
+   "instructorOrPartner": "Frontend Mentor",
+   "courseUrl": "https://www.frontendmentor.io/",
+   "difficulty": "ALL_LEVELS",
+   "isFree": false,
+   "priceLabel": "",
+   "matchedSkillTags": [
+    "html-css",
+    "javascript",
+    "react"
+   ]
+  }
+ ]
+}
